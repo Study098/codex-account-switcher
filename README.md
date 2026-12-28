@@ -4,6 +4,10 @@ A lightweight, single-file, zero-dependency Windows desktop switcher for OpenAI 
 
 一个轻量、单文件、零第三方依赖的 Windows 桌面端 OpenAI Codex 多账号切换与额度管理工具（基于 C# WinForms 与 .NET Framework 4.x 原生编译）。
 
+<p align="center">
+  <img src="docs/preview.png" alt="Codex Account Switcher Preview" width="560" />
+</p>
+
 ---
 
 ## Features / 核心功能
