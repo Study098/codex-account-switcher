@@ -1,0 +1,20 @@
+# Compiled binaries (publish via GitHub Releases / Actions)
+*.exe
+*.sha256
+
+# Sensitive / local runtime files
+*.dpapi
+*.codexbak
+*.settings.json
+*.lang
+auth.json
+*.tmp
+*.log
+
+# IDE / OS junk
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
+*.user
+*.suo
